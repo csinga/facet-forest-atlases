@@ -1,0 +1,40 @@
+{
+  "Congo": {
+    "forest_ha": [
+      0.09,
+      0.0,
+      0.0
+    ],
+    "net_change_ha": -0.09,
+    "trajectories_ha": {
+      "100": 0.09
+    },
+    "omitted_ha": 0.09
+  },
+  "DRC": {
+    "forest_ha": [
+      0.18,
+      0.09,
+      0.18
+    ],
+    "net_change_ha": 0.0,
+    "trajectories_ha": {
+      "001": 0.09,
+      "101": 0.09,
+      "110": 0.09
+    },
+    "omitted_ha": 0.0
+  },
+  "Gabon": {
+    "forest_ha": [
+      0.09,
+      0.09,
+      0.09
+    ],
+    "net_change_ha": 0.0,
+    "trajectories_ha": {
+      "111": 0.09
+    },
+    "omitted_ha": 0.0
+  }
+}
